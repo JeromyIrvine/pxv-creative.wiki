@@ -9,6 +9,6 @@ For the first version of the pack, we're going to focus on the following things:
 
 In future versions, we will also consider completely new block types.
 
-# Project Structure
+# Project Structure and Process
 
 Each block that we add should be tracked in the Issues tab.
