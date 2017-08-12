@@ -1,4 +1,4 @@
-The Pixelvania Creative Blocks Pack is a Minecraft mod built using Forge. The pack's primary goal is to extend the base blocks with new variations and types. The pack will include blocks, slabs, stairs, floor tiles (think carpet but with wood or stone material), and doors.
+The Pixelvania Creative Blocks Pack is a Minecraft mod built using Forge. The pack's primary goal is to extend the base blocks with new variations and types. The pack will include blocks, slabs, stairs, floor tiles (think carpet but with wood or stone material), doors, and trap doors.
 
 ## Priorities
 For the first version of the pack, we're going to focus on the following things:
