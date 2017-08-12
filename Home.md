@@ -14,6 +14,6 @@ In future versions, we will also consider completely new block types.
 
 Each block that we add should be tracked in the Issues tab.
 
-Block names should follow the convention of {basetype}_{color}[_{variant}]. For example, stonebrick_gray, stonebrick_gray_slab, etc.
+Block names should follow the convention of {basetype}\_{color}[\_{variant}]. For example, stonebrick_gray, stonebrick_gray_slab, etc.
 
 Variants will each have their own sub-folder in the /models folder to make organization easier.
